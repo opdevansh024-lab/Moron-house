@@ -1,0 +1,28 @@
+{
+  "id": "/",
+  "name": "Mournhouse — Mansion Survival Horror",
+  "short_name": "Mournhouse",
+  "description": "Survive the entity stalking Mournhouse. Search the mansion for tools and keys, hide in silence, unlock the front door, and escape.",
+  "dir": "ltr",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#07080a",
+  "theme_color": "#07080a",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
